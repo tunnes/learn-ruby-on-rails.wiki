@@ -23,3 +23,9 @@ When we start an new rails project its create varios folders in general the most
   |-- vendor (The assets third-party library)
 ````   
 
+*Rails Environments*  
+In rails we can use various environments, but per default in an regular rails project wen get tree environments: *Developer*, *Test* and *Production* to use server with the environment config we can set in rails server argument like this:
+````shell
+rails server -e PRODUCTION 
+````
+*Note*: The environment argument is an rails constant an this configurations is localed in `/config/environments`
